@@ -1,5 +1,9 @@
 # 20h Momentum, 12h Rebal, Top5, Gate+1.5%, 65% Inv, 15% Start
 
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9/junod1908/u-bryanphan-solana-1h-bar-paper-e74995a9/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9/junod1908/u-bryanphan-solana-1h-bar-paper-e74995a9/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9)
+
 A deterministic paper-trading bot for the make.fun `solana-bars-1h`
 template (`bars-replay/v1`), built for a cold-start 72-bar final.
 
